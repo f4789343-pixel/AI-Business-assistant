@@ -8,7 +8,7 @@ import json
 
 load_dotenv()
 
-model = "gpt-6-luna"
+model = "liquid/lfm-3-1.7b:free"
 start = time.perf_counter()
 client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url=os.getenv("OPENROUTER_BASE_URL"))
 
